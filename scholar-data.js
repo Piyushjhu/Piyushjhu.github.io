@@ -3,9 +3,9 @@ window.SCHOLAR_DATA = {
   "profileId": "L0GoOBAAAAAJ",
   "sourceUrl": "https://scholar.google.com/citations?user=L0GoOBAAAAAJ&hl=en",
   "name": "Piyush Wanchoo",
-  "updatedAt": "2026-12-03T12:35:17+00:00",
+  "updatedAt": "2026-12-04T19:02:11+00:00",
   "metrics": {
-    "citations": 304,
+    "citations": 306,
     "hIndex": 9,
     "i10Index": 9
   },
@@ -142,7 +142,7 @@ window.SCHOLAR_DATA = {
       "authors": "A Konale, Z Ahmed, P Wanchoo, V Srivastava",
       "venue": "International Journal of Plasticity 168, 103701, 2023",
       "year": "2023",
-      "citations": 41,
+      "citations": 43,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=L0GoOBAAAAAJ&citation_for_view=L0GoOBAAAAAJ%3ATyk-4Ss8FVUC"
     },
     {
