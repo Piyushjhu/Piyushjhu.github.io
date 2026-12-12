@@ -3,9 +3,9 @@ window.SCHOLAR_DATA = {
   "profileId": "L0GoOBAAAAAJ",
   "sourceUrl": "https://scholar.google.com/citations?user=L0GoOBAAAAAJ&hl=en",
   "name": "Piyush Wanchoo",
-  "updatedAt": "2026-12-11T03:24:14+00:00",
+  "updatedAt": "2026-12-12T03:21:17+00:00",
   "metrics": {
-    "citations": 308,
+    "citations": 312,
     "hIndex": 9,
     "i10Index": 9
   },
@@ -34,7 +34,7 @@ window.SCHOLAR_DATA = {
       "authors": "P Wanchoo, R Berlia, T Weihs, KT Ramesh",
       "venue": "Journal of the Mechanics and Physics of Solids, 106523, 2026",
       "year": "2026",
-      "citations": 5,
+      "citations": 6,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=L0GoOBAAAAAJ&citation_for_view=L0GoOBAAAAAJ%3AUebtZRa9Y70C"
     },
     {
@@ -97,7 +97,7 @@ window.SCHOLAR_DATA = {
       "authors": "P Wanchoo, A Pandey, M Leger, J LeBlanc, A Shukla",
       "venue": "Journal of the Mechanics and Physics of Solids 187, 105646, 2024",
       "year": "2024",
-      "citations": 22,
+      "citations": 23,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=L0GoOBAAAAAJ&citation_for_view=L0GoOBAAAAAJ%3AY0pCki6q_DkC"
     },
     {
@@ -106,7 +106,7 @@ window.SCHOLAR_DATA = {
       "authors": "P Wanchoo, S Kishore, A Pandey, A Shukla",
       "venue": "Journal of Sandwich Structures & Materials 26 (2), 152-174, 2024",
       "year": "2024",
-      "citations": 25,
+      "citations": 27,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=L0GoOBAAAAAJ&citation_for_view=L0GoOBAAAAAJ%3A2osOgNQ5qMEC"
     },
     {
