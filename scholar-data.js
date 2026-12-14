@@ -3,9 +3,9 @@ window.SCHOLAR_DATA = {
   "profileId": "L0GoOBAAAAAJ",
   "sourceUrl": "https://scholar.google.com/citations?user=L0GoOBAAAAAJ&hl=en",
   "name": "Piyush Wanchoo",
-  "updatedAt": "2026-12-13T01:59:44+00:00",
+  "updatedAt": "2026-12-14T01:53:54+00:00",
   "metrics": {
-    "citations": 312,
+    "citations": 313,
     "hIndex": 9,
     "i10Index": 9
   },
@@ -133,7 +133,7 @@ window.SCHOLAR_DATA = {
       "authors": "HWX Li, P Wanchoo, A Shukla, D Chelidze",
       "venue": "Mechanical Systems and Signal Processing 200, 110541, 2023",
       "year": "2023",
-      "citations": 8,
+      "citations": 9,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=L0GoOBAAAAAJ&citation_for_view=L0GoOBAAAAAJ%3Ad1gkVwhDpl0C"
     },
     {
