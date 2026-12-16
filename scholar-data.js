@@ -3,11 +3,11 @@ window.SCHOLAR_DATA = {
   "profileId": "L0GoOBAAAAAJ",
   "sourceUrl": "https://scholar.google.com/citations?user=L0GoOBAAAAAJ&hl=en",
   "name": "Piyush Wanchoo",
-  "updatedAt": "2026-12-15T07:39:10+00:00",
+  "updatedAt": "2026-12-16T04:44:43+00:00",
   "metrics": {
-    "citations": 313,
-    "hIndex": 9,
-    "i10Index": 9
+    "citations": 314,
+    "hIndex": 10,
+    "i10Index": 10
   },
   "publications": [
     {
@@ -20,6 +20,15 @@ window.SCHOLAR_DATA = {
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=L0GoOBAAAAAJ&citation_for_view=L0GoOBAAAAAJ%3A5nxA0vEk-isC"
     },
     {
+      "id": "L0GoOBAAAAAJ:UebtZRa9Y70C",
+      "title": "High-throughput dynamic experiments: The statistics of spall failure at ultra-high strain rates",
+      "authors": "P Wanchoo, R Berlia, TP Weihs, KT Ramesh",
+      "venue": "Journal of the Mechanics and Physics of Solids 210, 106523, 2026",
+      "year": "2026",
+      "citations": 6,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=L0GoOBAAAAAJ&citation_for_view=L0GoOBAAAAAJ%3AUebtZRa9Y70C"
+    },
+    {
       "id": "L0GoOBAAAAAJ:hqOjcs7Dif8C",
       "title": "AIMD-L: An automated laboratory for high-throughput characterization of structural materials for extreme environments",
       "authors": "TC Hufnagel, P Addepalli, A Bhattacharjee, R Berlia, J El-Awady, D Elbert, ...",
@@ -27,15 +36,6 @@ window.SCHOLAR_DATA = {
       "year": "2026",
       "citations": 5,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=L0GoOBAAAAAJ&citation_for_view=L0GoOBAAAAAJ%3AhqOjcs7Dif8C"
-    },
-    {
-      "id": "L0GoOBAAAAAJ:UebtZRa9Y70C",
-      "title": "High-throughput dynamic experiments: The statistics of spall failure at ultra-high strain rates",
-      "authors": "P Wanchoo, R Berlia, T Weihs, KT Ramesh",
-      "venue": "Journal of the Mechanics and Physics of Solids, 106523, 2026",
-      "year": "2026",
-      "citations": 6,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=L0GoOBAAAAAJ&citation_for_view=L0GoOBAAAAAJ%3AUebtZRa9Y70C"
     },
     {
       "id": "L0GoOBAAAAAJ:_FxGoFyzp5QC",
@@ -133,7 +133,7 @@ window.SCHOLAR_DATA = {
       "authors": "HWX Li, P Wanchoo, A Shukla, D Chelidze",
       "venue": "Mechanical Systems and Signal Processing 200, 110541, 2023",
       "year": "2023",
-      "citations": 9,
+      "citations": 10,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=L0GoOBAAAAAJ&citation_for_view=L0GoOBAAAAAJ%3Ad1gkVwhDpl0C"
     },
     {
