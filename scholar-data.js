@@ -3,7 +3,7 @@ window.SCHOLAR_DATA = {
   "profileId": "L0GoOBAAAAAJ",
   "sourceUrl": "https://scholar.google.com/citations?user=L0GoOBAAAAAJ&hl=en",
   "name": "Piyush Wanchoo",
-  "updatedAt": "2026-12-17T16:31:39+00:00",
+  "updatedAt": "2026-12-18T16:13:56+00:00",
   "metrics": {
     "citations": 314,
     "hIndex": 10,
