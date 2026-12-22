@@ -3,9 +3,9 @@ window.SCHOLAR_DATA = {
   "profileId": "L0GoOBAAAAAJ",
   "sourceUrl": "https://scholar.google.com/citations?user=L0GoOBAAAAAJ&hl=en",
   "name": "Piyush Wanchoo",
-  "updatedAt": "2026-12-21T19:48:56+00:00",
+  "updatedAt": "2026-12-22T17:33:06+00:00",
   "metrics": {
-    "citations": 314,
+    "citations": 315,
     "hIndex": 10,
     "i10Index": 10
   },
@@ -151,7 +151,7 @@ window.SCHOLAR_DATA = {
       "authors": "P Wanchoo, A Pandey, A Shukla",
       "venue": "Extreme Mechanics Letters 63, 102061, 2023",
       "year": "2023",
-      "citations": 16,
+      "citations": 17,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=L0GoOBAAAAAJ&citation_for_view=L0GoOBAAAAAJ%3AqjMakFHDy7sC"
     },
     {
