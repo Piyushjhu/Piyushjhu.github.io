@@ -3,7 +3,7 @@ window.SCHOLAR_DATA = {
   "profileId": "L0GoOBAAAAAJ",
   "sourceUrl": "https://scholar.google.com/citations?user=L0GoOBAAAAAJ&hl=en",
   "name": "Piyush Wanchoo",
-  "updatedAt": "2026-12-31T17:53:36+00:00",
+  "updatedAt": "2027-01-01T18:11:49+00:00",
   "metrics": {
     "citations": 315,
     "hIndex": 10,
@@ -142,7 +142,7 @@ window.SCHOLAR_DATA = {
       "authors": "A Konale, Z Ahmed, P Wanchoo, V Srivastava",
       "venue": "International Journal of Plasticity 168, 103701, 2023",
       "year": "2023",
-      "citations": 43,
+      "citations": 44,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=L0GoOBAAAAAJ&citation_for_view=L0GoOBAAAAAJ%3ATyk-4Ss8FVUC"
     },
     {
@@ -214,7 +214,7 @@ window.SCHOLAR_DATA = {
       "authors": "P Wanchoo, H Matos, CE Rousseau, A Shukla",
       "venue": "Composite Structures 263, 113530, 2021",
       "year": "2021",
-      "citations": 88,
+      "citations": 87,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=L0GoOBAAAAAJ&citation_for_view=L0GoOBAAAAAJ%3A9yKSN-GCB0IC"
     },
     {
